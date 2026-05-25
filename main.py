@@ -44,12 +44,12 @@ def delete_contact():
 def exit_program():
     pass
 
-
+#####################################################
 # Block of constants and global variables
 glob = {
     'program_run': True
 }
-
+#####################################################
 
 # Main loop of program
 while glob['program_run']:

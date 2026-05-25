@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cb0da0b2-1a36-416e-a015-05d2d86adf84" name="Changes" comment="Start_Fish">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="cb0da0b2-1a36-416e-a015-05d2d86adf84" name="Changes" comment="Start_Fish_01">
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -83,7 +82,15 @@
       <option name="project" value="LOCAL" />
       <updated>1779705865912</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Start_Fish_01">
+      <option name="closed" value="true" />
+      <created>1779706400863</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1779706400863</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -100,6 +107,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Start" />
     <MESSAGE value="Start_Fish" />
-    <option name="LAST_COMMIT_MESSAGE" value="Start_Fish" />
+    <MESSAGE value="Start_Fish_01" />
+    <option name="LAST_COMMIT_MESSAGE" value="Start_Fish_01" />
   </component>
 </project>
