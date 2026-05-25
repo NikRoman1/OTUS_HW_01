@@ -1,16 +1,45 @@
-# This is a sample Python script.
-
-# Press Shift+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
-
-
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+# создание меню
+def create_menu():
+    pass
 
 
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
+# открыть файл
+def open_base():
+    pass
 
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+
+# сохранить файл
+def save_base():
+    pass
+
+
+# показать все контакты
+def show_all_contacts():
+    pass
+
+
+# создать контакт
+def create_contact():
+    pass
+
+
+# найти контакт
+
+def find_contact():
+    pass
+
+
+# изменить контакт
+
+def change_contact():
+    pass
+
+
+# удалить контакт
+def delete_contact():
+    pass
+
+
+# выход
+def exit_program:
+    pass
